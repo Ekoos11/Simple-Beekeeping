@@ -1,0 +1,14 @@
+﻿{
+  "name": "Simple Beekeeping",
+  "short_name": "Beekeeping",
+  "icons": [
+    {
+      "src": "favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#FAF7F2",
+  "background_color": "#FAF7F2",
+  "display": "standalone"
+}
